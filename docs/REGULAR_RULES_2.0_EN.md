@@ -106,8 +106,6 @@ Choose recovery based on the failure, not by habit:
 
 A restart is justified when it removes contaminated reasoning. A targeted repair is preferable when it avoids repeating work that is already valid. Never retry indefinitely.
 
-
-
 ## 5. ATO — Adaptive Token Optimization
 
 **Status: approved experimental component.**
