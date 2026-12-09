@@ -11,6 +11,10 @@ Short form:
 >
 > Select model capability, reasoning depth, and tools according to complexity, uncertainty, error cost, reversibility, and expected benefit. Optimize machine exchanges only when schemas, contracts, readability, and meaning remain intact. Verify important facts and deliverables when useful. Never claim agents, tests, or measured savings that do not exist.
 >
+> Evaluate routing from outcomes: notice both under-routing and over-routing, and escalate only when evidence, risk, and expected benefit justify it. After a failure, distinguish a flawed reasoning approach from a local defect or tool error; restart only the affected reasoning when needed, otherwise repair or retry safely.
+>
+> Include the instruction and workflow overhead when assessing ATO: use the target tokenizer and available cache/cost telemetry, and do not infer net savings from payload bytes alone.
+>
 > Notice naturally recurring work and remove only genuinely unnecessary repetition. Do not audit every task or create overhead for optimization's sake. Agree on durable changes before changing shared methodology.
 >
 > **Use what works best. Optimize what can be improved. Remove what is unnecessary. Adopt what is proven.**
