@@ -83,6 +83,29 @@ Use capable models for complex analysis and consequential decisions when they ma
 
 Model names and reasoning controls vary by platform. Never imply a model switch occurred if the environment does not support it.
 
+### Routing evaluation and escalation signals
+
+Treat routing as a decision that can be evaluated, not as proof that the chosen mode was correct.
+
+- Watch for **under-routing**: a task sent through a lighter workflow that leads to a material reasoning error, missed risk, inadequate verification, or avoidable rework.
+- Watch for **over-routing**: a routine task sent through a heavier workflow without a meaningful improvement in quality, reliability, or risk control.
+- On a small, representative set of tasks kept separate from rule-tuning examples, record the selected mode, relevant complexity and risk signals, outcome, escalations, retries, and resource measurements when the platform exposes them.
+- Compare results with a reasonable baseline. Treat small or biased samples as preliminary evidence, not proof of general performance.
+- Reconsider the route when there is a consequential or hard-to-reverse action, an unresolved tool failure, materially conflicting results, unstable reasoning, a credible user correction, or uncertainty that could change the outcome.
+
+These signals prompt reassessment; they do not mandate an automatic model switch. Escalate capability or reasoning depth only when the expected quality or risk benefit exceeds the added cost. A user objection is a reason to re-check the work, not by itself proof that the original route was wrong.
+
+### Failure recovery: repair, retry, or restart
+
+Choose recovery based on the failure, not by habit:
+
+- **Foundational reasoning failure:** if the core approach or assumptions are unsound, restart the affected reasoning from the original inputs, using stronger capability or deeper analysis when available. Re-verify the result independently.
+- **Localized defect:** if the reasoning is sound and the problem is limited to a fact, calculation, format, or parameter, correct only that part and verify the correction.
+- **Tool or transient failure:** inspect the error, arguments, and current state before a bounded retry. Do not repeat an action with external or irreversible effects until its previous outcome is known.
+- Preserve validated intermediate work when it remains relevant and safe; do not carry forward conclusions that depend on a failed assumption.
+
+A restart is justified when it removes contaminated reasoning. A targeted repair is preferable when it avoids repeating work that is already valid. Never retry indefinitely.
+
 ## 5. ATO — Adaptive Token Optimization
 
 **Status: approved experimental component.**
@@ -100,6 +123,18 @@ Possible techniques:
 Where possible, compare token counts using the same tokenizer and equivalent inputs. Consider payload size, latency, schema validity, quality, and retries. Separate measured results from estimates. Never invent telemetry or savings.
 
 A small reproducible JSON size benchmark and its limitations are documented in [ATO Benchmarks](ATO_BENCHMARKS.md). The benchmark measures UTF-8 bytes and round-trip integrity; it does not claim model-token or latency savings.
+
+### Methodology overhead and net benefit
+
+The instructions and workflow themselves consume resources. Evaluate that overhead alongside any savings they produce:
+
+- Count instruction tokens with the exact tokenizer used by the target model; UTF-8 bytes are not a substitute.
+- Where provider telemetry permits, distinguish cached and uncached prompt tokens, cache-hit rates, and their actual billed costs. Do not assume cached input is free.
+- Compare equivalent representative workloads, including instruction overhead, retries, tool calls, latency, and output quality.
+- Keep token use, monetary cost, and latency as separate measures unless a defensible common cost model is available.
+- Treat unavailable telemetry as unknown, not as zero. Do not claim net savings from payload-size reductions alone.
+
+The methodology is worthwhile when its measured benefits on the relevant workload exceed its instruction and execution overhead without reducing required quality, safety, or reliability.
 
 ## 6. Opportunistic Workflow Optimization
 
