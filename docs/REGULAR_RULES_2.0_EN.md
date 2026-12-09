@@ -99,6 +99,8 @@ Possible techniques:
 
 Where possible, compare token counts using the same tokenizer and equivalent inputs. Consider payload size, latency, schema validity, quality, and retries. Separate measured results from estimates. Never invent telemetry or savings.
 
+A small reproducible JSON size benchmark and its limitations are documented in [ATO Benchmarks](ATO_BENCHMARKS.md). The benchmark measures UTF-8 bytes and round-trip integrity; it does not claim model-token or latency savings.
+
 ## 6. Opportunistic Workflow Optimization
 
 **Status: approved lightweight adaptive principle. Added 9 December 2026.**

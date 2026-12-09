@@ -15,6 +15,7 @@ Regular Rules is a lightweight, platform-independent methodology for working wit
 - [Полная методология — русский](docs/REGULAR_RULES_2.0_RU.md)
 - [Quick start](docs/QUICK_START.md)
 - [Integration guide](docs/INTEGRATION_GUIDE.md)
+- [ATO benchmark: reproducible JSON size test](docs/ATO_BENCHMARKS.md)
 - [Changelog](CHANGELOG.md)
 - [Contributing](CONTRIBUTING.md)
 - [Attribution](ATTRIBUTION.md)

@@ -11,3 +11,7 @@ Initial portable public edition.
 - Documented SWARM as experimental; simulated perspectives are not independent agents.
 - Added English and Russian documentation, quick start, integration, and contribution guidance.
 - Selected CC BY 4.0 and credited the project as a human–AI collaborative effort.
+
+## Unreleased
+- Added a reproducible ATO JSON payload benchmark and a standard-library test script.
+- Documented byte-size savings separately from model-token savings; no model-token or latency claims are made.

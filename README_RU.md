@@ -17,6 +17,7 @@ Regular Rules — независимая от платформы методол�
 - [Full methodology — English](docs/REGULAR_RULES_2.0_EN.md)
 - [Краткое руководство](docs/QUICK_START.md)
 - [Руководство по интеграции](docs/INTEGRATION_GUIDE.md)
+- [ATO Benchmarks — воспроизводимый тест JSON](docs/ATO_BENCHMARKS.md)
 - [История изменений](CHANGELOG.md)
 - [Участие в проекте](CONTRIBUTING.md)
 
