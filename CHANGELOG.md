@@ -1,6 +1,14 @@
 # Changelog
 
+# Changelog
+
+## Unreleased
+- Extended AMRR with lightweight evaluation of under-routing and over-routing, evidence-based escalation signals, and a recovery policy that distinguishes full reasoning restarts from targeted repairs and bounded tool retries.
+- Extended ATO guidance to account for instruction and workflow overhead, exact-tokenizer measurements, cached versus uncached prompt usage, and separate reporting of tokens, cost, and latency.
+- Added guidance for evaluating the methodology on representative held-out tasks without treating small samples or unavailable telemetry as proof.
+
 ## 2.0.0 — 2026-12-09
+
 Initial public release of the portable Regular Rules methodology.
 - Consolidated the Regular Rules Core and Adaptive Workflow.
 - Documented FAST, PRO, and DEEP modes.
