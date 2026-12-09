@@ -13,5 +13,8 @@ Initial portable public edition.
 - Selected CC BY 4.0 and credited the project as a human–AI collaborative effort.
 
 ## Unreleased
+- Reworked the English and Russian landing pages for clearer positioning and faster onboarding.
+- Added citation metadata using CITATION.cff.
+- Replaced the informal license summary with the canonical CC BY 4.0 legal text so repository license detection can identify it.
 - Added a reproducible ATO JSON payload benchmark and a standard-library test script.
 - Documented byte-size savings separately from model-token savings; no model-token or latency claims are made.

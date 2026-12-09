@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use or adapt Regular Rules, please cite this repository and indicate any changes."
+title: "Regular Rules 2.0"
+version: "2.0.0"
+date-released: 2026-12-09
+authors:
+  - name: "smokingjohnny13-rgb"
+abstract: "A lightweight, model-agnostic methodology for adaptive AI workflows, proportional reasoning, quality-first verification, and resource-aware collaboration."
+repository-code: "https://github.com/smokingjohnny13-rgb/regular-rules"
+license: "CC-BY-4.0"
+keywords:
+  - artificial intelligence
+  - AI assistants
+  - AI agents
+  - adaptive workflow
+  - reasoning
+  - token optimization
