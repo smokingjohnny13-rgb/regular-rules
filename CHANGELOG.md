@@ -1,7 +1,5 @@
 # Changelog
 
-# Changelog
-
 ## Unreleased
 - Extended AMRR with lightweight evaluation of under-routing and over-routing, evidence-based escalation signals, and a recovery policy that distinguishes full reasoning restarts from targeted repairs and bounded tool retries.
 - Extended ATO guidance to account for instruction and workflow overhead, exact-tokenizer measurements, cached versus uncached prompt usage, and separate reporting of tokens, cost, and latency.
