@@ -7,7 +7,7 @@ Use two layers:
 1. **Compact operating instruction:** add section 11 of the full methodology to system prompts, project instructions, or persistent context where supported.
 2. **Full reference:** make the complete methodology available as project knowledge or an attached reference.
 
-This keeps limited instruction fields concise while preserving detailed guidance.
+This keeps limited instruction fields concise while preserving detailed guidance. In the 2.1.0-testing.1 experiment, keep Core active, retrieve references progressively, and retain original source access for any compact context. Load only what the task requires; do not claim a runtime capability unless available.
 
 ## Chat assistants
 - Put the compact instruction in custom or project instructions.

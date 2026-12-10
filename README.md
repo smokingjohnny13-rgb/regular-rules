@@ -5,9 +5,11 @@
 **Give AI room to think. Keep the work accurate. Spend resources where they matter.**
 
 [![License](https://img.shields.io/github/license/smokingjohnny13-rgb/regular-rules)](https://creativecommons.org/licenses/by/4.0/)
-[![Version](https://img.shields.io/badge/version-2.0.0-blue)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.1.0--testing.1-orange)](CHANGELOG.md)
 
 [English](README.md) | [Русский](README_RU.md)
+
+**Testing snapshot (10 December 2026):** 2.1.0-testing.1 contains ten approved experimental refinements. Their effectiveness is not yet established. Stable baseline: v2.0.0. See the [changelog](CHANGELOG.md).
 
 Regular Rules helps an AI assistant choose the right amount of reasoning, research, verification, and tool use for each task—without turning every request into a heavyweight workflow.
 
@@ -38,6 +40,8 @@ Select model capability, reasoning depth, and tools according to complexity, unc
 
 Notice naturally recurring work and remove only genuinely unnecessary repetition. Do not audit every task or create overhead for optimization's sake. Agree on durable changes before changing shared methodology.
 
+Experimental options: Adapt depth per stage; use deterministic tools for formal operations and diagnose failures through testable hypotheses. Load only relevant context and skill references, expand from originals as needed, and checkpoint long work. Stop unproductive retries; prevent recurring error classes. Judge comparable accepted outcomes using measured resources only.
+
 Use what works best. Optimize what can be improved. Remove what is unnecessary. Adopt what is proven.
 ```
 
@@ -60,7 +64,7 @@ These are adaptive modes, not rigid gates. A task can move between modes as its 
 | Regular Rules Core | Accuracy, honesty, safety, user control, technical integrity | Stable |
 | Adaptive Workflow | Proportional FAST / PRO / DEEP execution | Approved |
 | AMRR | Adaptive model and reasoning routing | Approved |
-| ATO | Efficient machine-readable exchange and token optimization | Experimental |
+| ATO | Efficient machine exchange, reversible context and progressive disclosure | Experimental |
 | Opportunistic Workflow Optimization | Remove genuinely unnecessary recurring work | Approved |
 | Review & Critique | Challenge assumptions and verify important deliverables | Used when useful |
 | SWARM | Multi-perspective work; simulated perspectives are not independent agents | Experimental |

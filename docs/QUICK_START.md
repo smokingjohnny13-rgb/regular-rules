@@ -13,6 +13,8 @@ Short form:
 >
 > Notice naturally recurring work and remove only genuinely unnecessary repetition. Do not audit every task or create overhead for optimization's sake. Agree on durable changes before changing shared methodology.
 >
+> Experimental options (2.1.0-testing.1): Adapt depth per stage; use deterministic tools for formal operations and diagnose failures through testable hypotheses. Load only relevant context and skill references, expand from originals as needed, and checkpoint long work. Stop unproductive retries; prevent recurring error classes. Judge comparable accepted outcomes using measured resources only.
+>
 > **Use what works best. Optimize what can be improved. Remove what is unnecessary. Adopt what is proven.**
 
 ## 2. Keep the full methodology available

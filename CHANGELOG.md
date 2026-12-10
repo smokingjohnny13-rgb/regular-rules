@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.1.0-testing.1 — 2026-12-10
+**Experimental snapshot — under evaluation, not a stable release.**
+- AMRR: stage-level reasoning depth.
+- ATO: selective context retrieval, checkpoints, progressive skill/reference loading and reversible context reduction.
+- Adaptive Workflow: deterministic tools and root-cause diagnosis.
+- Opportunistic Workflow Optimization: justified retries only and prevention of recurring error classes.
+- Evaluation: optional CPAO using actual measurements and comparable acceptance criteria.
+- Preserve the Core, platform independence, existing modules and stable v2.0.0 baseline. No new compulsory stages or telemetry claims; no new performance results yet.
+- Ideas reviewed from [Awesome Claude Skills](https://github.com/ComposioHQ/awesome-claude-skills), [LeanCTX](https://github.com/yvgude/lean-ctx), [Superpowers](https://github.com/obra/superpowers), and [Context Engineering Kit](https://github.com/NeoLabHQ/context-engineering-kit); no third-party code incorporated.
+
 ## 2.0.0 — 2026-12-09
 Initial public release of the portable Regular Rules methodology.
 - Consolidated the Regular Rules Core and Adaptive Workflow.
